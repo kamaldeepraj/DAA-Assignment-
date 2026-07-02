@@ -1,5 +1,5 @@
 # DAA-Assignment-
-This repo consists of assignments and projects of CN
+This repo consists of assignments and projects of DAA  
 ## Assignment 1 [Binary Search]
 In this assignment we take to perform two tasks  
 1.Write Algorithm for Binary Search.  
